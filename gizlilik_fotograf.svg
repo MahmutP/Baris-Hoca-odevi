@@ -1,0 +1,7 @@
+<svg width="600" height="800" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#222"/>
+  <rect width="90%" height="90%" x="5%" y="5%" fill="none" stroke="#555" stroke-width="4" stroke-dasharray="20, 15"/>
+  <text x="50%" y="45%" fill="#fff" font-family="Arial, sans-serif" font-size="36" font-weight="bold" text-anchor="middle" dominant-baseline="middle">MAHREMİYET NEDENİYLE</text>
+  <text x="50%" y="52%" fill="#ccc" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" dominant-baseline="middle">FOTOĞRAF</text>
+  <text x="50%" y="59%" fill="#ccc" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" dominant-baseline="middle">EKLENMEMİŞTİR</text>
+</svg>

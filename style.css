@@ -1,0 +1,61 @@
+/* 
+  Global Styles for the Black & White Theme 
+  This file handles the custom overrides to ensure a strict black and white aesthetic.
+*/
+
+:root {
+    --bg-color: #000000;
+    --text-color: #ffffff;
+    --accent-color: #333333;
+    --hover-color: #666666;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar Customization */
+.navbar-custom {
+    background-color: var(--bg-color);
+    border-bottom: 1px solid var(--accent-color);
+}
+
+.navbar-brand, .nav-link {
+    color: var(--text-color) !important;
+}
+
+.nav-link:hover {
+    color: var(--hover-color) !important;
+}
+
+/* Grayscale Images */
+img.grayscale {
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+img.grayscale:hover {
+    filter: grayscale(0%); /* Optional: Color on hover */
+}
+
+/* Buttons */
+.btn-bw {
+    background-color: var(--text-color);
+    color: var(--bg-color);
+    border: 1px solid var(--text-color);
+    transition: all 0.3s ease;
+}
+
+.btn-bw:hover {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid var(--accent-color);
+    padding: 20px 0;
+    margin-top: 40px;
+}
